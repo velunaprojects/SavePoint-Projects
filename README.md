@@ -1,0 +1,54 @@
+<div align="center">
+
+# 🕹️ SavePoint Projects
+
+**Release publik aplikasi-aplikasi SavePoint Lab.**
+APK berversi, bertag per aplikasi, terverifikasi SHA-256.
+
+`Android` · `sideload` · `local-first`
+
+</div>
+
+---
+
+## Aplikasi
+
+| Aplikasi | Deskripsi | Release |
+| --- | --- | --- |
+| **SavePoint DL** | Downloader video Android lokal — yt-dlp + ffmpeg berjalan di HP, sesi login tidak pernah keluar perangkat | tag `savepoint-dl-v*` |
+| **Waras Player** | Pemutar video Android Material 3 — file lokal, daftar putar, URL, pindai folder | tag `waras-player-v*` |
+
+Unduh APK dari [Releases](../../releases), pilih tag aplikasi dan
+versi yang diinginkan. Nama file selalu menyertakan versi, dan
+SHA-256-nya tercatat di catatan rilis serta `update.json`.
+
+## Cara update bekerja
+
+Setiap aplikasi mengecek update-nya sendiri ke repo ini:
+
+1. Aplikasi meminta daftar release dari GitHub API.
+2. Release disaring berdasarkan **prefix tag aplikasinya**
+   (mis. `savepoint-dl-v`), jadi aplikasi tidak akan salah mengambil
+   update aplikasi lain.
+3. Berkas `update.json` pada release terbaru dibaca: berisi
+   `versionCode`, `versionName`, nama APK, dan SHA-256.
+4. Bila `versionCode` release lebih besar dari yang terpasang,
+   aplikasi menawarkan download, memverifikasi SHA-256 file yang
+   turun, lalu menampilkan prompt install Android.
+
+## Catatan
+
+- Semua build *debug-signed* untuk sideload pribadi, bukan Play
+  Store; Android akan menampilkan peringatan aplikasi tidak dikenal
+  saat pemasangan dan meminta izin install dari sumber ini.
+- Source code dikembangkan di repo private. Komponen pihak ketiga
+  mengikuti lisensinya masing-masing, tercatat di catatan rilis.
+- Aplikasi bersifat local-first: tidak ada server kami, tidak ada
+  analytics/telemetry, data sesi pengguna tidak dikirim ke mana pun
+  selain situs tujuan pengguna sendiri.
+
+---
+
+<div align="center">
+<sub>Dibangun dan dirawat oleh Andra & Kira · Medan, Indonesia</sub>
+</div>
