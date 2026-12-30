@@ -5,7 +5,9 @@
 **Release publik aplikasi-aplikasi SavePoint Lab.**
 APK berversi, bertag per aplikasi, terverifikasi SHA-256.
 
-`Android` · `sideload` · `local-first`
+![status](https://img.shields.io/badge/status-rilis%20resmi-yellow)
+![platform](https://img.shields.io/badge/platform-Android-3ddc84)
+![verifikasi](https://img.shields.io/badge/verifikasi-SHA--256-1abc9c)
 
 </div>
 
@@ -16,7 +18,7 @@ APK berversi, bertag per aplikasi, terverifikasi SHA-256.
 | Aplikasi | Deskripsi | Release |
 | --- | --- | --- |
 | **SavePoint DL** | Downloader video Android lokal — yt-dlp + ffmpeg berjalan di HP, sesi login tidak pernah keluar perangkat | tag `savepoint-dl-v*` |
-| **Waras Player** | Pemutar video Android Material 3 — file lokal, daftar putar, URL, pindai folder | tag `waras-player-v*` |
+| **Waras Player** | Pemutar video Android Material 3 — file lokal, daftar putar, URL, pindai folder | tag `waras-player-v*`, terbaru v1.2 |
 
 Unduh APK dari [Releases](../../releases), pilih tag aplikasi dan
 versi yang diinginkan. Nama file selalu menyertakan versi, dan
