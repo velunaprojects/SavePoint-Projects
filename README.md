@@ -18,7 +18,7 @@ APK berversi, bertag per aplikasi, terverifikasi SHA-256.
 | Aplikasi | Deskripsi | Release |
 | --- | --- | --- |
 | **SavePoint DL** | Downloader video Android lokal — yt-dlp + ffmpeg berjalan di HP, sesi login tidak pernah keluar perangkat | tag `savepoint-dl-v*` |
-| **PixelQuest Player** | Pemutar video Android ala MX Player berkulit pixel (tema Gelap/Terang/Senja ala SPDL) — pustaka folder otomatis, dot merah file baru, kontrol lengkap + gesture, Pencari Duplikat internal/SD | tag `pixelquest-player-v*`, terbaru [v2.6](https://github.com/velunaprojects/SavePoint-Projects/releases/tag/pixelquest-player-v2.6) |
+| **PixelQuest Player** | Pemutar video Android ala MX Player berkulit pixel (tema Gelap/Terang/Senja ala SPDL) — pustaka folder otomatis, dot merah file baru, kontrol lengkap + gesture, Pencari Duplikat internal/SD | tag `pixelquest-player-v*`, terbaru [v2.7](https://github.com/velunaprojects/SavePoint-Projects/releases/tag/pixelquest-player-v2.7) |
 
 Unduh APK dari [Releases](../../releases), pilih tag aplikasi dan
 versi yang diinginkan. Nama file selalu menyertakan versi, dan
